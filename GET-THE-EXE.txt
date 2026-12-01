@@ -1,0 +1,20 @@
+HOW TO GET SmartPrintAgent-Setup.exe  (no Windows PC, no Python, no coding)
+===========================================================================
+I cannot build a Windows .exe on my side, so GitHub (free) builds it for you in ~5 minutes.
+
+1. Create a free account at github.com  ->  New repository (Private is fine, name: smart-print).
+2. Upload this project:  "Add file" > "Upload files" > drag ALL files/folders of this project
+   (or just the printer-agent folder contents) > Commit.
+   IMPORTANT: the hidden folder  .github/workflows/build-agent.yml  must be uploaded too.
+   If it is missing: Add file > Create new file > type the name  .github/workflows/build-agent.yml
+   > paste the contents of that file > Commit.
+3. Open the "Actions" tab > click "Build Windows Agent" > "Run workflow" (green button).
+4. Wait ~5 minutes until it shows a green tick. Open that run > scroll to "Artifacts" >
+   download "SmartPrintAgent-Setup" (a zip containing SmartPrintAgent-Setup.exe).
+5. Upload SmartPrintAgent-Setup.exe to your website folder:  downloads/
+   Admin > Settings > "Printer agent" will then show a "Download Windows agent" button.
+   Give shop owners that button/link - they only install it, nothing to build.
+
+SHOP OWNER (one time):  run SmartPrintAgent-Setup.exe > Finish > a window opens >
+paste the Connect code from Admin > Settings > Save & start.  After that the agent starts by itself
+every time Windows starts (printer icon near the clock, green = online).

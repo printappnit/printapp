@@ -1,0 +1,2 @@
+Options -Indexes
+DirectoryIndex customer/index.php index.php
